@@ -1,0 +1,86 @@
+{
+ "duration_s": 68.639,
+ "flash": [
+  128,
+  132
+ ],
+ "fps": 30,
+ "note": "1 hook courtroom fifty stand firm, 2 setting Port Chicago pier loading, 3 segregated little training pressed faster, 4 E. A. Bryan explosives dusk second ship, 5 night fire then detonation distant, 6 memorial dawn empty pier flag half, 7 ordered back barracks crates, 8 Mare Island refusal line untouched load, 9 fifty held firm mutiny charge, 10 Marshall publicizes convicted courtroom, 11 lit-fireworks analogy home, 12 desegregation safe loading training board, 13 Truman equality integrated march flag, 14 2024 exoneration memorial confetti, 15 callback golden ship sails salute",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 128
+  },
+  {
+   "id": 2,
+   "a": 128,
+   "b": 294
+  },
+  {
+   "id": 3,
+   "a": 294,
+   "b": 433
+  },
+  {
+   "id": 4,
+   "a": 433,
+   "b": 592
+  },
+  {
+   "id": 5,
+   "a": 592,
+   "b": 724
+  },
+  {
+   "id": 6,
+   "a": 724,
+   "b": 854
+  },
+  {
+   "id": 7,
+   "a": 854,
+   "b": 990
+  },
+  {
+   "id": 8,
+   "a": 990,
+   "b": 1135
+  },
+  {
+   "id": 9,
+   "a": 1135,
+   "b": 1249
+  },
+  {
+   "id": 10,
+   "a": 1249,
+   "b": 1387
+  },
+  {
+   "id": 11,
+   "a": 1387,
+   "b": 1555
+  },
+  {
+   "id": 12,
+   "a": 1555,
+   "b": 1700
+  },
+  {
+   "id": 13,
+   "a": 1700,
+   "b": 1819
+  },
+  {
+   "id": 14,
+   "a": 1819,
+   "b": 1932
+  },
+  {
+   "id": 15,
+   "a": 1932,
+   "b": 2059
+  }
+ ]
+}

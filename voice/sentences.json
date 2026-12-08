@@ -1,0 +1,112 @@
+{
+ "full_duration": 68.639,
+ "sentence_sum_raw": 73.170292,
+ "scale": 0.9380719705204947,
+ "sentences": [
+  {
+   "sentence": "Fifty sailors were tried for mutiny for refusing to load ammunition the unsafe way again.",
+   "start": 0.0,
+   "end": 4.268,
+   "duration": 4.268,
+   "words": 15
+  },
+  {
+   "sentence": "In July nineteen forty-four, at Port Chicago, California, Black sailors loaded munitions for the Pacific war.",
+   "start": 4.268,
+   "end": 9.787,
+   "duration": 5.519,
+   "words": 16
+  },
+  {
+   "sentence": "Segregated by the Navy, they received little training, while officers pressed them to load faster and faster.",
+   "start": 9.787,
+   "end": 14.417,
+   "duration": 4.63,
+   "words": 17
+  },
+  {
+   "sentence": "On July seventeenth, the ship E. A. Bryan held over four thousand six hundred tons of explosives.",
+   "start": 14.417,
+   "end": 19.742,
+   "duration": 5.325,
+   "words": 17
+  },
+  {
+   "sentence": "At ten eighteen, fire flashed on the pier. Seconds later, the munitions detonated.",
+   "start": 19.742,
+   "end": 24.149,
+   "duration": 4.407,
+   "words": 13
+  },
+  {
+   "sentence": "Three hundred twenty people died, most of them Black sailors. More than three hundred ninety were injured.",
+   "start": 24.149,
+   "end": 28.473,
+   "duration": 4.324,
+   "words": 17
+  },
+  {
+   "sentence": "Luckily, survivors lived to tell what happened. Unluckily, weeks later they were ordered back to the same work.",
+   "start": 28.473,
+   "end": 32.991,
+   "duration": 4.518,
+   "words": 18
+  },
+  {
+   "sentence": "At Mare Island, two hundred fifty-eight refused ammunition duty, saying they would obey any other order.",
+   "start": 32.991,
+   "end": 37.843,
+   "duration": 4.852,
+   "words": 16
+  },
+  {
+   "sentence": "Fifty held firm. The Navy charged them not with fear, but with mutiny.",
+   "start": 37.843,
+   "end": 41.639,
+   "duration": 3.796,
+   "words": 13
+  },
+  {
+   "sentence": "Thurgood Marshall publicized their case, but all fifty were convicted and sentenced to hard labor.",
+   "start": 41.639,
+   "end": 46.241,
+   "duration": 4.602,
+   "words": 15
+  },
+  {
+   "sentence": "Racing untrained hands with explosives is like racing carrying lit fireworks: speed itself becomes the danger.",
+   "start": 46.241,
+   "end": 51.844,
+   "duration": 5.602,
+   "words": 16
+  },
+  {
+   "sentence": "Public anger forced change. In nineteen forty-six, the Navy began desegregating, and the fifty were freed.",
+   "start": 51.844,
+   "end": 56.668,
+   "duration": 4.824,
+   "words": 16
+  },
+  {
+   "sentence": "In nineteen forty-eight, President Truman ordered equality across America's armed forces.",
+   "start": 56.668,
+   "end": 60.63,
+   "duration": 3.963,
+   "words": 11
+  },
+  {
+   "sentence": "In twenty twenty-four, the Navy finally exonerated every convicted sailor.",
+   "start": 60.63,
+   "end": 64.398,
+   "duration": 3.768,
+   "words": 10
+  },
+  {
+   "sentence": "They never refused to serve their country. They refused an unsafe order, and helped change it.",
+   "start": 64.398,
+   "end": 68.639,
+   "duration": 4.241,
+   "words": 16
+  }
+ ]
+}
